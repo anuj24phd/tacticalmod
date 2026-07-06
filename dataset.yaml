@@ -2,11 +2,12 @@
 # Rebuild this corpus by following README.md (harmonization -> balancing).
 # Paths are relative to the repo root once outputs/military_unified_dataset/
 # has been generated locally.
+# NOTE: only train/val splits exist for this corpus; no held-out test set
+# was constructed (see paper Sec. 4.2).
 
 path: outputs/military_unified_dataset
 train: images/train
 val: images/val
-test: images/test
 
 nc: 13
 names:
