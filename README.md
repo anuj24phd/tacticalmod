@@ -3,7 +3,7 @@
 **Unifying Eight Heterogeneous Military Imagery Datasets into a Single Corpus
 and Real-Time Detection Baseline**
 
-Anuj Agrawal, Rajesh Rohilla — Delhi Technological University / BEL
+Anuj Agrawal, Rajesh Rohilla — Delhi Technological University
 
 This repository contains the full pipeline to (1) rebuild the Tactical-MOD
 unified corpus from eight public datasets, (2) train the YOLOv8-X baseline,
