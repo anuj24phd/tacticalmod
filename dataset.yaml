@@ -1,0 +1,25 @@
+# Tactical-MOD unified dataset config
+# Rebuild this corpus by following README.md (harmonization -> balancing).
+# Paths are relative to the repo root once outputs/military_unified_dataset/
+# has been generated locally.
+
+path: outputs/military_unified_dataset
+train: images/train
+val: images/val
+test: images/test
+
+nc: 13
+names:
+  0: military_personnel
+  1: tank
+  2: armored_vehicle
+  3: military_truck
+  4: military_jeep
+  5: fighter_jet
+  6: helicopter
+  7: military_drone
+  8: bomber_transport
+  9: military_ship
+  10: artillery_radar
+  11: military_equipment
+  12: civilian
